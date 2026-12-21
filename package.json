@@ -1,0 +1,50 @@
+{
+  "name": "llmstxt-kit",
+  "version": "0.1.0",
+  "description": "Validate and generate llms.txt files (llmstxt.org) from the command line, CI, or Node.js. Zero dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "llmstxt": "bin/llmstxt.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/*.js bin/*.js",
+    "validate:example": "node bin/llmstxt.js validate examples/llms.txt"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "keywords": [
+    "llms.txt",
+    "llms-txt",
+    "llm",
+    "ai",
+    "seo",
+    "geo",
+    "sitemap",
+    "validator",
+    "cli",
+    "documentation"
+  ],
+  "author": "Mohamed Rishad (https://github.com/rishad7060)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rishad7060/llmstxt-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rishad7060/llmstxt-kit/issues"
+  },
+  "homepage": "https://github.com/rishad7060/llmstxt-kit#readme"
+}

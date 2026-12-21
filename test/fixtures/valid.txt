@@ -1,0 +1,7 @@
+# Valid
+
+> A valid file.
+
+## Docs
+
+- [Home](https://example.com/): Landing page

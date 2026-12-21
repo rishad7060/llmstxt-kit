@@ -1,0 +1,15 @@
+# llmstxt-kit
+
+> Zero-dependency CLI and Node.js library to validate and generate llms.txt files.
+
+llmstxt-kit checks files against the llmstxt.org specification and can build a
+starter llms.txt from any site's sitemap.xml.
+
+## Docs
+
+- [README](https://github.com/rishad7060/llmstxt-kit/blob/main/README.md): Installation, CLI usage and library API
+- [Validation rules](https://github.com/rishad7060/llmstxt-kit/blob/main/README.md#validation-rules): Every rule with its default severity
+
+## Optional
+
+- [Changelog](https://github.com/rishad7060/llmstxt-kit/blob/main/CHANGELOG.md): Release history

@@ -1,0 +1,27 @@
+name: 'llms.txt validator'
+description: 'Validate an llms.txt file against the llmstxt.org specification'
+author: 'rishad7060'
+branding:
+  icon: 'check-circle'
+  color: 'green'
+inputs:
+  path:
+    description: 'Path or URL of the llms.txt file to validate'
+    required: false
+    default: 'llms.txt'
+  strict:
+    description: 'Fail the job on warnings as well as errors'
+    required: false
+    default: 'false'
+runs:
+  using: 'composite'
+  steps:
+    - name: Validate llms.txt
+      shell: bash
+      env:
+        LLMSTXT_PATH: ${{ inputs.path }}
+        LLMSTXT_STRICT: ${{ inputs.strict }}
+      run: |
+        args=(validate "$LLMSTXT_PATH")
+        if [ "$LLMSTXT_STRICT" = "true" ]; then args+=(--strict); fi
+        node "${{ github.action_path }}/bin/llmstxt.js" "${args[@]}"
